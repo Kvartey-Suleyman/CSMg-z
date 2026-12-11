@@ -38,12 +38,6 @@ nav a:hover{color:var(--teal-d)}
 .hero .eyebrow{color:var(--teal)}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-56px;position:relative;z-index:3}
-.stat{background:var(--card);border-radius:18px;padding:22px;text-align:center;box-shadow:0 6px 22px rgba(18,41,77,.1);border-top:6px solid var(--teal)}
-.stat b{display:block;font-family:'Rubik',Arial,sans-serif;font-size:42px;color:var(--teal-d);line-height:1}
-.stat span{color:var(--muted);font-weight:600;font-size:16px}
-
 /* about */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .two img{border-radius:22px;width:100%}
@@ -61,6 +55,18 @@ nav a:hover{color:var(--teal-d)}
 .card p{margin:0;color:var(--muted);font-size:16.5px}
 .tag{display:inline-block;background:var(--tint);color:var(--teal-d);font-weight:700;font-size:13px;padding:3px 12px;border-radius:999px;margin-bottom:10px}
 
+/* facts (hakkımızda) */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.fact{background:linear-gradient(135deg,var(--teal-d),var(--blue));color:#fff;border-radius:14px;padding:12px 6px;text-align:center;border-bottom:4px solid var(--red);box-shadow:0 4px 14px rgba(31,95,174,.25)}
+.fact b{display:block;font-family:'Rubik',Arial,sans-serif;font-size:26px;line-height:1.1}
+.fact span{font-size:13px;font-weight:700;opacity:.95}
+
+/* iş birlikleri */
+.g2{grid-template-columns:repeat(2,1fr)}
+.lead{color:var(--muted);max-width:720px;margin:0 0 8px}
+h3.group{margin:34px 0 14px;color:var(--teal-d);font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+#isbirlikleri .card img{height:240px}
+
 /* gallery */
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .gallery figure{margin:0;position:relative;border-radius:18px;overflow:hidden}
@@ -68,11 +74,10 @@ nav a:hover{color:var(--teal-d)}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(18,41,77,.85);color:#fff;font-weight:700;font-size:15px;padding:10px 14px}
 
 /* doctors */
-.doc{text-align:center;padding:28px 20px}
-.avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-family:'Rubik',Arial,sans-serif;font-weight:600;font-size:34px;color:#fff;background:var(--teal-d)}
-.doc:nth-child(2) .avatar{background:var(--blue)}
-.doc:nth-child(3) .avatar{background:var(--navy)}
-.doc:nth-child(4) .avatar{background:#3b8f94}
+.doc{text-align:center;padding:0}
+.docphoto{position:relative;aspect-ratio:4/5;background:linear-gradient(135deg,var(--teal-d),var(--blue));display:flex;align-items:center;justify-content:center}
+.docphoto .avatar{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Rubik',Arial,sans-serif;font-weight:600;font-size:34px;color:#fff;background:rgba(255,255,255,.2)}
+.doc .docphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .doc .role{color:var(--teal-d);font-weight:700;font-size:15px;margin:0 0 4px}
 .note{font-size:14.5px;color:var(--muted);margin-top:18px}
 
@@ -100,7 +105,6 @@ footer .row{display:flex;gap:30px;justify-content:space-between;flex-wrap:wrap}
 footer small{display:block;margin-top:18px;color:#8FA9C2;line-height:1.5}
 
 @media(max-width:900px){
-  .stats{grid-template-columns:1fr 1fr}
   .g3,.g4,.gallery{grid-template-columns:1fr 1fr}
   .two{grid-template-columns:1fr}
   nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);flex-direction:column;padding:18px 20px;gap:14px;border-bottom:1px solid #d3e4e4}
@@ -111,8 +115,8 @@ footer small{display:block;margin-top:18px;color:#8FA9C2;line-height:1.5}
 @media(max-width:560px){
   body{font-size:17px}
   section{padding:52px 0}
-  .g3,.g4,.gallery,.row2{grid-template-columns:1fr}
+  .g2,.g3,.g4,.gallery,.row2{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
   .gallery img{height:200px}
-  .stat b{font-size:34px}
   .brand span{display:none}
 }
