@@ -102,6 +102,19 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(43,181,184,.35);b
 footer{background:var(--navy);color:#B8CCDB;padding:40px 0;font-size:15px}
 footer a{color:#fff}
 footer .row{display:flex;gap:30px;justify-content:space-between;flex-wrap:wrap}
+.social{display:inline-flex;align-items:center;vertical-align:middle;min-height:24px;gap:8px;margin-top:12px;margin-right:18px;color:#fff;font-weight:700}
+.social:hover{color:var(--teal)}
+.info a{color:var(--blue);font-weight:700}
+
+/* sss */
+.faq{max-width:820px}
+.faq details{background:var(--card);border-radius:16px;margin:12px 0;box-shadow:0 3px 14px rgba(18,41,77,.07);border-left:6px solid var(--teal)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-family:'Rubik',Arial,sans-serif;font-weight:600;font-size:18px;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--teal-d);font-weight:500}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0;padding:0 22px 20px;color:var(--muted)}
+
 footer small{display:block;margin-top:18px;color:#8FA9C2;line-height:1.5}
 
 @media(max-width:900px){
